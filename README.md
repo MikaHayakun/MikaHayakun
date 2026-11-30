@@ -71,11 +71,11 @@ Torne-se [Contribuitor](https://github.com/MikaHayakun/totem-instituicao-saude/g
 
 ---
 
-## WEi by Legacy AI · Um tempo para se ouvir
+## MikaWeiByLegacyAI · Um tempo para se ouvir
 
 Tem dias em que alguma coisa incomoda, mas é difícil explicar. Talvez você queira falar e nem saiba por onde começar.
 
-O Mikawei apresenta perguntas para conduzir você a olhar com mais calma para o que está sentindo e organizar em palavras o que anda confuso. Você pode começar sem ter tudo explicado.
+O site apresenta perguntas para conduzir você a olhar com mais calma para o que está sentindo e organizar em palavras o que anda confuso. Você pode começar sem ter tudo explicado.
 
 É um espaço de apoio, reflexão e autoescuta.
 
