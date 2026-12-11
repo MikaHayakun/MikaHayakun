@@ -91,7 +91,7 @@ Torne-se [Contribuitor](https://totem-instituicao-saude-demonstracao.mikahliz.ch
 
 **Escolha uma imagem que faça sentido para você. Ela carrega uma história que vai tocar a sua alma…**
 
-Trechos da vida real que vão te ajudar a encontrar um novo sentido para sua trajetória. Um caminho sem volta...e de repente, algo muda em você! 
+Histórias da vida real que vão te ajudar a encontrar um novo sentido para sua trajetória. Um caminho sem volta...e de repente, algo muda em você! 
 
 Uma Página de Cada Vez reúne trechos de autobiografia. Você escolhe por onde começar e segue no seu ritmo.
 
