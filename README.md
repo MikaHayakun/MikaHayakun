@@ -93,7 +93,7 @@ Torne-se [Contribuitor](https://totem-instituicao-saude-demonstracao.mikahliz.ch
 
 Trechos da vida real que vão te ajudar a encontrar um novo sentido para sua trajetória. Um caminho sem volta...e de repente, algo muda em você! 
 
-Uma Página de Cada Vez reúne três histórias. Você escolhe por onde começar e segue no seu ritmo.
+Uma Página de Cada Vez reúne trechos de autobiografia. Você escolhe por onde começar e segue no seu ritmo.
 
 Visite o site, conheça a apresentação do acervo e escolha sua primeira leitura.
 
